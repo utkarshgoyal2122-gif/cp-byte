@@ -21,32 +21,31 @@ public:
         if(count/k<1)
             return head;
         int times=count/k;
-        ListNode *first=new ListNode(0);
-        first->next=head;
-        head=first;
-        //ListNode *prev,second,curr,front;
-        while(first->next && times)
+        ListNode *main=new ListNode(0);
+        main->next=head;
+        head=main;
+        while(main->next && times)
         {
-            ListNode *second=first->next;
-            ListNode *prev=first;
-            ListNode *curr=first->next;
+            ListNode *second=main->next;
+            ListNode *prev=main;
+            ListNode *curr=main->next;
             int x=k;
             while(x && curr)
             {
-                ListNode *front=curr->next;
+                ListNode *fut=curr->next;
                 curr->next=prev;
                 prev=curr;
-                curr=front;
+                curr=fut;
                 x--;
             }
-            first->next=prev;
+            main->next=prev;
             second->next=curr;
-            first=second;
+            main=second;
             times--;
         }
-        first=head;
+        main=head;
         head=head->next;
-        delete first;
+        delete main;
         return head;
     }
 };
