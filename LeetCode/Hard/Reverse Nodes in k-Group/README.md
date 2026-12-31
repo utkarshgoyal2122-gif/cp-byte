@@ -8,11 +8,11 @@
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/reverse-nodes-in-k-group/) |
 | **Runtime** | 0 ms |
-| **Memory** | 16.4 MB |
+| **Memory** | 16.3 MB |
 
 ## Approach
 
-We have to reverse the order of every group of `k` nodes in the linked list. It's similar to reversing the entire linked list, but here we divide the list into groups of k nodes based on the total count of nodes (count/k) and reverse each group separately. If the remaining nodes are fewer than k, we leave them unchanged.
+We have to reverse the order of every group of `k` nodes in the linked list. It's similar to reversing the entire linked list, but here we divide the list into groups of `k` nodes based on the total count of nodes (`count/k`) and reverse each group separately. If the remaining nodes are fewer than `k`, we leave them unchanged.
 
 ## Problem Description
 
