@@ -13,4 +13,5 @@ All solved problems organized by pattern/category.
 - [Linked List Cycle](./LeetCode/Easy/Linked%20List%20Cycle) - *Easy*
 
 ## Arrays & Hashing
+- [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 - [Maximum Product Subarray](./GeeksForGeeks/Medium/Maximum%20Product%20Subarray) - *Medium*
